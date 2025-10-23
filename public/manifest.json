@@ -1,0 +1,10 @@
+{
+  "short_name": "ZapTasks",
+  "name": "Todo App - AltSchool Exam",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "description": "A simple Todo application for AltSchool exam.",
+  "orientation": "portrait-primary"
+}
